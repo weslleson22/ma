@@ -1,0 +1,69 @@
+ASN,Nome,Tipo,Descrição,Cidade,Estado,Localidade_Code,IPs_24,Total_IPs_24
+1916,RNP,EDU,educação,São Luís,MA,slz,132.255.96.0/24; 132.255.98.0/24; 150.161.0.0/24; 150.161.128.0/24; 150.165.0.0/24; 150.165.128.0/24; 200.17.0.0/24; 200.17.10.0/24; 200.17.4.0/24; 200.17.7.0/24 ... (+2 mais),12
+14026,Simet,CAP,"provedor de conteúdo, aplicações ou serviços",São Luís,MA,slz,200.192.104.0/24; 200.194.128.0/24; 200.194.129.0/24; 200.194.130.0/24; 200.194.131.0/24; 200.194.132.0/24; 200.194.133.0/24; 200.194.134.0/24; 200.194.135.0/24; 200.194.136.0/24 ... (+3 mais),13
+20121,IX.br,ETC,outros,São Luís,MA,slz,187.16.206.0/24,1
+28604,Globo,CAP,"provedor de conteúdo, aplicações ou serviços",São Luís,MA,slz,N/A,0
+28652,Maxx,ISP,provedor de conexão,São Luís,MA,slz,N/A,0
+53048,CTE-TELECOM,ISP,provedor de conexão,São Luís,MA,slz,N/A,0
+61832,Alloha - Giga Mais Empresas,ISP,provedor de conexão,São Luís,MA,slz,170.81.192.0/24; 170.81.193.0/24; 170.81.194.0/24; 170.81.195.0/24; 177.66.120.0/24; 177.66.122.0/24; 177.72.0.0/24; 45.236.68.0/24; 45.236.69.0/24; 45.236.70.0/24 ... (+1 mais),11
+61876,DELTA,ETC,outros,São Luís,MA,slz,201.150.124.0/24; 201.150.125.0/24; 201.150.126.0/24; 201.150.127.0/24,4
+262393,TIG.com,ETC,outros,São Luís,MA,slz,131.72.244.0/24; 131.72.245.0/24; 131.72.246.0/24; 131.72.247.0/24; 138.121.248.0/24; 138.121.250.0/24; 177.129.80.0/24; 177.129.84.0/24; 177.129.87.0/24; 177.190.240.0/24 ... (+2 mais),12
+262456,ELO,ETC,outros,São Luís,MA,slz,177.54.128.0/24; 177.54.129.0/24; 177.54.130.0/24; 177.54.131.0/24; 177.54.132.0/24; 177.54.133.0/24; 177.54.134.0/24; 177.54.135.0/24; 177.54.136.0/24; 177.54.137.0/24 ... (+2 mais),12
+262503,Wiki Telecom,ISP,provedor de conexão,São Luís,MA,slz,167.249.168.0/24; 167.249.169.0/24; 167.249.170.0/24; 167.249.171.0/24; 177.66.192.0/24; 177.66.193.0/24; 177.66.194.0/24; 177.66.195.0/24; 177.91.52.0/24; 177.91.53.0/24 ... (+6 mais),16
+263044,IX.br(PTT.br) - LG,ETC,outros,São Luís,MA,slz,N/A,0
+263327,Online Telecom,ISP,provedor de conexão,São Luís,MA,slz,191.7.192.0/24; 191.7.194.0/24; 191.7.196.0/24; 191.7.198.0/24; 191.7.200.0/24; 191.7.202.0/24; 191.7.204.0/24,7
+263362,SPEEDNETMA,ISP,provedor de conexão,São Luís,MA,slz,191.37.152.0/24; 191.37.154.0/24; 191.37.156.0/24; 191.37.158.0/24,4
+263528,LIG16,ISP,provedor de conexão,São Luís,MA,slz,170.254.4.0/24; 170.254.5.0/24; 170.254.6.0/24; 191.253.64.0/24; 191.253.65.0/24; 191.253.66.0/24; 191.253.67.0/24,7
+263929,portaldamasceno,ISP,provedor de conexão,São Luís,MA,slz,138.219.132.0/24; 138.219.134.0/24,2
+263980,G3TELECOM,ISP,provedor de conexão,São Luís,MA,slz,138.255.244.0/24; 138.255.245.0/24; 45.232.200.0/24; 45.232.201.0/24; 45.232.202.0/24; 45.232.203.0/24; 45.232.244.0/24; 45.232.245.0/24; 45.232.246.0/24; 45.232.247.0/24,10
+264294,Ora Telecom,ISP,provedor de conexão,São Luís,MA,slz,138.121.128.0/24; 138.121.130.0/24; 143.0.176.0/24; 143.0.178.0/24; 177.107.16.0/24; 177.107.18.0/24; 177.107.20.0/24; 177.107.22.0/24; 177.107.24.0/24; 177.107.28.0/24 ... (+1 mais),11
+264567,LOOPFIBRA,ISP,provedor de conexão,São Luís,MA,slz,138.0.232.0/24; 138.0.233.0/24; 138.0.234.0/24; 190.83.40.0/24; 190.83.41.0/24; 190.83.42.0/24,6
+264997,DIRECTTELECOM,ISP,provedor de conexão,São Luís,MA,slz,170.84.144.0/24; 170.84.146.0/24; 177.12.144.0/24; 177.12.148.0/24,4
+265192,NOVA,ETC,outros,São Luís,MA,slz,167.249.144.0/24; 167.249.145.0/24; 167.249.146.0/24; 167.249.147.0/24,4
+265242,Iusecom,ISP,provedor de conexão,São Luís,MA,slz,168.0.20.0/24; 168.0.21.0/24; 168.0.22.0/24,3
+265255,Terranet,ETC,outros,São Luís,MA,slz,167.250.164.0/24; 167.250.165.0/24; 167.250.166.0/24; 167.250.167.0/24,4
+265269,MEGALINK,ETC,outros,São Luís,MA,slz,168.90.88.0/24; 168.90.89.0/24; 168.90.90.0/24; 168.90.91.0/24,4
+265300,Regional Telecom,ISP,provedor de conexão,São Luís,MA,slz,168.121.68.0/24; 168.121.69.0/24; 168.121.70.0/24; 168.121.71.0/24; 200.106.132.0/24; 200.106.133.0/24; 200.106.134.0/24; 200.106.135.0/24; 200.125.176.0/24; 200.125.177.0/24 ... (+1 mais),11
+265976,NETFULL,ETC,outros,São Luís,MA,slz,131.196.64.0/24; 131.196.66.0/24,2
+265979,DATALIG,ISP,provedor de conexão,São Luís,MA,slz,164.163.252.0/24; 164.163.254.0/24; 164.163.255.0/24,3
+265994,Agencia Estadual de Tecnologia do Maranhao,GOV,empresa estatal ou órgão governamental,São Luís,MA,slz,181.191.88.0/24,1
+267501,Equatorial Telecom,ISP,provedor de conexão,São Luís,MA,slz,201.182.64.0/24; 201.182.65.0/24; 201.182.66.0/24; 201.182.67.0/24; 206.1.98.0/24; 45.183.132.0/24; 45.183.133.0/24; 45.183.134.0/24; 45.183.135.0/24,9
+268011,NETFACIL,ISP,provedor de conexão,São Luís,MA,slz,45.167.140.0/24; 45.167.141.0/24; 45.167.142.0/24; 45.167.143.0/24,4
+268076,WEBNET,ETC,outros,São Luís,MA,slz,45.169.10.0/24; 45.169.8.0/24,2
+268471,Estrelas Internet,ISP,provedor de conexão,São Luís,MA,slz,0.0.0.0/24; 38.224.128.0/24; 38.224.129.0/24; 38.224.130.0/24; 38.224.131.0/24; 45.160.192.0/24; 45.160.193.0/24; 45.160.194.0/24; 45.160.195.0/24,9
+268518,STAR,ETC,outros,São Luís,MA,slz,45.162.128.0/24; 45.162.129.0/24; 45.162.130.0/24; 45.162.131.0/24,4
+268649,millyphb,ISP,provedor de conexão,São Luís,MA,slz,45.164.252.0/24; 45.164.253.0/24; 45.164.254.0/24; 45.164.255.0/24,4
+268663,CHAPANET,ISP,provedor de conexão,São Luís,MA,slz,45.165.12.0/24; 45.165.13.0/24; 45.165.14.0/24; 45.165.15.0/24,4
+269090,Grande Net,ISP,provedor de conexão,São Luís,MA,slz,45.178.76.0/24; 45.178.77.0/24; 45.178.78.0/24; 45.178.79.0/24,4
+269107,WEBNET,ISP,provedor de conexão,São Luís,MA,slz,45.179.148.0/24; 45.179.149.0/24; 45.179.150.0/24; 45.179.151.0/24,4
+269194,ST1.INTERNET,ISP,provedor de conexão,São Luís,MA,slz,0.0.0.0/24; 45.166.32.0/24; 45.179.236.0/24; 45.179.237.0/24; 45.179.238.0/24; 45.179.239.0/24; 45.180.216.0/24; 45.180.217.0/24; 45.180.218.0/24; 45.180.219.0/24 ... (+4 mais),14
+269260,Fabreu Telecom,ISP,provedor de conexão,São Luís,MA,slz,45.182.232.0/24; 45.182.233.0/24; 45.182.234.0/24; 45.182.235.0/24,4
+269423,NETNOAR,ISP,provedor de conexão,São Luís,MA,slz,45.186.120.0/24; 45.186.121.0/24; 45.186.122.0/24; 45.186.123.0/24,4
+269466,DW Telecom,ISP,provedor de conexão,São Luís,MA,slz,45.187.128.0/24; 45.187.129.0/24; 45.187.130.0/24; 45.187.131.0/24,4
+269530,AccessNet,ISP,provedor de conexão,São Luís,MA,slz,45.188.184.0/24; 45.188.185.0/24; 45.188.186.0/24; 45.188.187.0/24,4
+269538,CONECTEC,ISP,provedor de conexão,São Luís,MA,slz,45.188.200.0/24; 45.188.201.0/24; 45.188.202.0/24; 45.188.203.0/24,4
+269548,MUNDONET,ISP,provedor de conexão,São Luís,MA,slz,45.189.16.0/24; 45.189.17.0/24; 45.189.18.0/24; 45.189.19.0/24,4
+269634,FIXTELL,ETC,outros,São Luís,MA,slz,181.224.216.0/24; 181.224.218.0/24; 45.190.120.0/24; 45.190.121.0/24; 45.190.122.0/24; 45.190.123.0/24,6
+269658,HUGSTELECOM,ISP,provedor de conexão,São Luís,MA,slz,45.191.16.0/24; 45.191.17.0/24,2
+269712,OCTA,ISP,provedor de conexão,São Luís,MA,slz,190.112.156.0/24; 190.112.157.0/24; 190.112.158.0/24; 190.112.159.0/24,4
+270265,Vavatec,ISP,provedor de conexão,São Luís,MA,slz,200.108.164.0/24,1
+270428,OLN,ETC,outros,São Luís,MA,slz,190.111.184.0/24; 190.111.185.0/24; 190.111.186.0/24; 190.111.187.0/24,4
+270438,GBNETMA,ISP,provedor de conexão,São Luís,MA,slz,200.11.108.0/24; 200.11.110.0/24; 200.11.111.0/24,3
+270497,HRCNET,ISP,provedor de conexão,São Luís,MA,slz,24.152.116.0/24; 24.152.117.0/24; 24.152.118.0/24; 24.152.119.0/24,4
+270553,CONEXAO,ETC,outros,São Luís,MA,slz,189.85.108.0/24; 189.85.109.0/24; 189.85.110.0/24; 189.85.111.0/24,4
+270711,Cloud Telecom,ISP,provedor de conexão,São Luís,MA,slz,189.127.128.0/24; 189.127.129.0/24; 189.127.130.0/24; 189.127.131.0/24,4
+271148,NEXTALL,ISP,provedor de conexão,São Luís,MA,slz,179.42.100.0/24; 179.42.101.0/24; 179.42.102.0/24; 179.42.103.0/24,4
+271175,ARACAGY-NET,ISP,provedor de conexão,São Luís,MA,slz,179.51.176.0/24; 179.51.178.0/24; 179.51.179.0/24,3
+271201,vianet telecomunicacoes ltda,ISP,provedor de conexão,São Luís,MA,slz,179.49.184.0/24; 179.49.186.0/24,2
+271383,Criativa,ISP,provedor de conexão,São Luís,MA,slz,200.36.212.0/24; 200.36.213.0/24; 200.36.214.0/24; 200.36.215.0/24,4
+271560,PHXNET,ISP,provedor de conexão,São Luís,MA,slz,179.63.132.0/24; 179.63.133.0/24; 179.63.134.0/24; 179.63.135.0/24,4
+271578,Linkmar,ISP,provedor de conexão,São Luís,MA,slz,N/A,0
+272191,BNJNET,ETC,outros,São Luís,MA,slz,N/A,0
+272467,HI-MAX,ETC,outros,São Luís,MA,slz,N/A,0
+272701,ULTRANET,ISP,provedor de conexão,São Luís,MA,slz,N/A,0
+272788,ENZONET,ISP,provedor de conexão,São Luís,MA,slz,N/A,0
+273357,mks net,ISP,provedor de conexão,São Luís,MA,slz,206.84.77.0/24,1
+273394,TEEB,ETC,outros,São Luís,MA,slz,191.7.32.0/24; 191.7.34.0/24,2
+273756,Intralinkk,ISP,provedor de conexão,São Luís,MA,slz,N/A,0
+273818,ConectJa,ISP,provedor de conexão,São Luís,MA,slz,201.71.12.0/24; 201.71.14.0/24; 201.71.15.0/24,3
+274389,F-NET,ETC,outros,São Luís,MA,slz,N/A,0
